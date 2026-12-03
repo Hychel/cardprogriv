@@ -28,3 +28,11 @@ input,select{width:100%}input:focus,select:focus{outline:2px solid var(--ac);bor
 .seg{display:flex;background:var(--gl);border:1px solid var(--bd);border-radius:14px;padding:3px;margin:4px 0}.seg button{flex:1;border:0;background:none;padding:9px}.seg button.on{background:var(--gr);color:#fff;font-weight:700}
 .bar{height:10px;border-radius:5px;background:var(--gr);min-width:3px;transition:width .5s}
 .op{padding:11px 0;border-bottom:1px solid var(--bd)}.op:last-child{border:0}.tag{font-size:11px;border:1px solid var(--bd);border-radius:8px;padding:1px 7px;color:var(--mu)}
+.hero{overflow:hidden}.cv{text-shadow:0 1px 3px #0006}
+.deck{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px max(16px,calc(50% - 124px)) 14px;margin:0 -16px;position:relative;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 280px;scroll-snap-align:center;transform:scale(.9);opacity:.55;transition:transform .25s,opacity .25s;position:relative}.slide.cur{transform:scale(1);opacity:1}
+.num{position:absolute;top:-4px;left:-4px;z-index:3;min-width:26px;height:26px;border-radius:13px;background:var(--gr);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center;padding:0 6px;box-shadow:0 4px 12px #0007}
+.dz{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.dz .dzi{margin:0;height:56px;border-radius:12px;border:2px solid transparent;color:#fff;font-size:11px;font-weight:600;padding:4px;display:grid;place-items:center;text-align:center;text-shadow:0 1px 3px #000a;cursor:pointer}
+.dz .dzi.on{border-color:#fff;box-shadow:0 0 0 2px var(--ac)}
